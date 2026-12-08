@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangladesh Bank AD (ICT) Model Test 2026</title>
+<meta name="claude:search" content="A 100-question MCQ model test in the Bangladesh Bank Assistant Director (ICT) format, with 1,000 questions in ten 100-question sets: 70 ICT, 20 IQ and mathematics and 10 English in each set. Answer on OMR-style bubbles against a 60-minute timer, then submit to see the score with 0.25 negative marking, a section breakdown and the answer key with explanations. A practice exam or mock test for bank job preparation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: an exam paper. Sticky invigilator bar on top, one column of numbered questions with OMR bubbles. */
+:root{--paper:#f1f4f1;--card:#fff;--ink:#14241c;--muted:#5a6a61;--line:#d3dad5;--accent:#0b6b4a;--accent-ink:#fff;--good:#1b7a3c;--bad:#b3261e;--warn:#8a5d00;
+--display:"Noto Serif Bengali",Georgia,serif;--body:"Hind Siliguri","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0f1613;--card:#17211c;--ink:#e6ece8;--muted:#9aa9a0;--line:#2b3a33;--accent:#4cc38a;--accent-ink:#06231a;--good:#5fd08a;--bad:#ff8a80;--warn:#e3b341}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0f1613;--card:#17211c;--ink:#e6ece8;--muted:#9aa9a0;--line:#2b3a33;--accent:#4cc38a;--accent-ink:#06231a;--good:#5fd08a;--bad:#ff8a80;--warn:#e3b341}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body)}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:10px;padding-bottom:10px}
+.clock{font-variant-numeric:tabular-nums;font-weight:600;font-size:1.35rem;min-width:4.2ch}
+.clock.low{color:var(--bad)}
+.count{color:var(--muted);font-variant-numeric:tabular-nums}
+.spacer{flex:1}
+.btn{border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:7px 16px;border-radius:6px;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+</style>
+<div class="bar"><div class="wrap">
+  <span class="clock" id="clock" aria-label="Time remaining">60:00</span>
+  <span class="count" id="count">Set 1: 0 of 100 answered</span>
+  <span class="spacer"></span>
+  <button class="btn ghost" id="startBtn" type="button">Start timer</button>
+  <button class="btn" id="submitBtn" type="button">Submit test</button>
+</div></div>
+
+<style>
+header.top{padding:28px 0 8px}
+header.top h1{font-size:1.9rem;line-height:1.2}
+.sub{color:var(--muted);margin:6px 0 16px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.rules b{display:block;font-size:1.1rem}
+.rules span{color:var(--muted);font-size:.9rem}
+.note{font-size:.92rem;color:var(--muted);border-left:3px solid var(--warn);padding-left:10px;margin:0 0 14px}
+.pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.pick label{color:var(--ink);font-weight:600}
+.pick select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--accent);border-radius:6px;padding:6px 10px;max-width:100%}
+nav.secs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+nav.secs a{color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--card);padding:4px 12px;border-radius:99px;font-size:.92rem}
+</style>
+<header class="top wrap">
+  <h1>Bangladesh Bank Assistant Director (ICT) Model Test 2026</h1>
+  <p class="sub">1,000 practice MCQs for the ICT post in ten 100-question sets. Original questions written to the published ICT syllabus, not copied from past papers.</p>
+  <ul class="rules">
+    <li><b>100 questions</b><span>1 mark each</span></li>
+    <li><b>60 minutes</b><span>starts with your first answer</span></li>
+    <li><b>−0.25</b><span>for each wrong answer</span></li>
+    <li><b>0</b><span>for a blank answer</span></li>
+  </ul>
+  <p class="note">Each set: ICT 70, IQ and Mathematics 20, English 10. Sets 2 to 10 label every ICT question with its syllabus topic. The 60-minute limit and the 0.25 negative mark are assumptions; check your admit card for the real rules.</p>
+  <p class="pick"><label for="setSel">Question set</label><select id="setSel"><option value="1">Set 1 (questions 1–100)</option><option value="2">Set 2 (questions 101–200)</option><option value="3">Set 3 (questions 201–300)</option><option value="4">Set 4 (questions 301–400)</option><option value="5">Set 5 (questions 401–500)</option><option value="6">Set 6 (questions 501–600)</option><option value="7">Set 7 (questions 601–700)</option><option value="8">Set 8 (questions 701–800)</option><option value="9">Set 9 (questions 801–900)</option><option value="10">Set 10 (questions 901–1000)</option></select><span>Each set keeps its own answers and timer.</span></p>
+  <nav class="secs" aria-label="Sections">
+    <a href="#ict">ICT 1–70</a><a href="#iqmath">IQ and Mathematics 71–90</a><a href="#english">English 91–100</a>
+  </nav>
+</header>
+
+<style>
+#result{display:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px;padding:18px;margin:14px 0}
+#result.show{display:block}
+.score{font-size:2.4rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.score small{font-size:1rem;color:var(--muted);font-weight:400}
+table.brk{width:100%;border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}
+.brk th,.brk td{text-align:right;padding:5px 6px;border-bottom:1px solid var(--line)}
+.brk th:first-child,.brk td:first-child{text-align:left}
+.brk th{color:var(--muted);font-weight:500;font-size:.88rem}
+.tablebox{overflow-x:auto}
+</style>
+<main class="wrap">
+<section id="result" aria-live="polite"></section>
+
+<style>
+h2.sec{font-size:1.3rem;margin:30px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--accent);scroll-margin-top:70px}
+h2.sec span{font-family:var(--body);font-size:.9rem;color:var(--muted);font-weight:400;margin-left:8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px;margin-bottom:10px;border-left-width:4px}
+.q.ok{border-left-color:var(--good)}.q.no{border-left-color:var(--bad)}.q.skip{border-left-color:var(--warn)}
+.tp{margin:0 0 4px;font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.02em}
+.qt{display:flex;gap:10px;margin:0 0 10px;font-weight:500}
+.qn{color:var(--muted);font-variant-numeric:tabular-nums;min-width:2.2ch}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (max-width:520px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:flex-start;gap:9px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;cursor:pointer;overflow-wrap:anywhere}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.bub{flex:none;width:24px;height:24px;border:1.5px solid var(--muted);border-radius:50%;display:grid;place-items:center;font-size:.78rem;font-weight:600;color:var(--muted)}
+.opt:hover{border-color:var(--accent)}
+.opt:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:1px}
+.opt.sel{border-color:var(--accent)}
+.opt.sel .bub{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.done .opt{cursor:default}.done .opt:hover{border-color:var(--line)}
+.done .opt.right{border-color:var(--good)}.done .opt.right .bub{background:var(--good);border-color:var(--good);color:#fff}
+.done .opt.wrong{border-color:var(--bad)}.done .opt.wrong .bub{background:var(--bad);border-color:var(--bad);color:#fff}
+.verdict{margin:10px 0 0;font-size:.93rem}
+.verdict b.ok{color:var(--good)}.verdict b.no{color:var(--bad)}.verdict b.skip{color:var(--warn)}
+footer{color:var(--muted);font-size:.88rem;padding:24px 0 40px}
+</style>
+<div id="paper"></div>
+<footer>Practice material prepared for self-study. Check the latest Bangladesh Bank circular for the official syllabus and marks distribution.</footer>
+</main>
+
+<script>
+const SECTIONS=[["ict","ICT","Data structures, digital logic, algorithms, programming, DBMS, web, networking, OS, security, fintech, CBDC, data centre, cloud"],["iqmath","IQ and Mathematics","Quantitative and analytical ability"],["english","English","Language"]];
+const TOTAL=3600,KEY="bbad2026-ict-model-test-v2",L="ABCD";
+const keyOf=n=>n===1?KEY:KEY+"-s"+n;
+const fresh=()=>({ans:{},start:0,done:false,used:0});
+function load(n){try{const j=JSON.parse(localStorage.getItem(keyOf(n)));if(j&&j.ans)return j}catch(e){}return fresh()}
+let ALL=[],Q=[],SET=1,st=fresh();
+const save=()=>{try{localStorage.setItem(keyOf(SET),JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const $=id=>document.getElementById(id);
+const paper=$("paper"),clock=$("clock"),count=$("count"),startBtn=$("startBtn"),submitBtn=$("submitBtn"),result=$("result"),setSel=$("setSel");
+let tick=null,armed=0;
+
+function render(){
+  let h="",cur=-1;
+  Q.forEach((q,i)=>{
+    if(q[0]!==cur){cur=q[0];const s=SECTIONS[cur];h+=`<h2 class="sec" id="${s[0]}">${s[1]}<span>${s[2]}</span></h2>`}
+    const a=st.ans[i];let cls="q",v="";
+    if(st.done){
+      const k=a===undefined?"skip":a===q[3]?"ok":"no";cls+=" "+k;
+      const lab=k==="ok"?"Correct, +1.":k==="no"?"Wrong, −0.25.":"Not answered, 0.";
+      v=`<p class="verdict"><b class="${k}">${lab}</b> Answer: ${L[q[3]]}. ${esc(q[4])}</p>`;
+    }
+    h+=`<div class="${cls}">${q[5]?`<p class="tp">${esc(q[5])}</p>`:""}<p class="qt"><span class="qn">${i+1}.</span><span>${esc(q[1])}</span></p><div class="opts" role="radiogroup" aria-label="Question ${i+1}">`;
+    q[2].forEach((o,j)=>{
+      let c="opt"+(a===j?" sel":"");
+      if(st.done){if(j===q[3])c+=" right";else if(a===j)c+=" wrong"}
+      h+=`<label class="${c}"><input type="radio" name="q${i}" id="q${i}o${j}" data-q="${i}" data-o="${j}"${a===j?" checked":""}${st.done?" disabled":""}><span class="bub">${L[j]}</span><span>${esc(o)}</span></label>`;
+    });
+    h+=`</div>${v}</div>`;
+  });
+  paper.innerHTML=h;paper.classList.toggle("done",st.done);
+  updateCount();
+}
+function updateCount(){count.textContent=`Set ${SET}: ${Object.keys(st.ans).length} of 100 answered`}
+function left(){return st.done?Math.max(0,TOTAL-st.used):st.start?Math.max(0,TOTAL-Math.floor((Date.now()-st.start)/1000)):TOTAL}
+function showClock(){const t=left();clock.textContent=String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0");clock.classList.toggle("low",!st.done&&t<300);if(!st.done&&st.start&&t<=0)finish()}
+function startTimer(){if(st.done||!Q.length)return;if(!st.start){st.start=Date.now();save()}startBtn.hidden=true;if(!tick)tick=setInterval(showClock,1000);showClock()}
+function finish(){
+  if(st.done)return;st.used=st.start?Math.min(TOTAL,Math.floor((Date.now()-st.start)/1000)):0;st.done=true;save();
+  clearInterval(tick);tick=null;render();showResult();showClock();result.scrollIntoView({block:"start"});
+}
+function showResult(){
+  const rows=SECTIONS.map(s=>({n:s[1],c:0,w:0,b:0}));
+  Q.forEach((q,i)=>{const a=st.ans[i],r=rows[q[0]];a===undefined?r.b++:a===q[3]?r.c++:r.w++});
+  const C=rows.reduce((x,r)=>x+r.c,0),W=rows.reduce((x,r)=>x+r.w,0),B=rows.reduce((x,r)=>x+r.b,0),S=C-W*.25;
+  const m=Math.floor(st.used/60),s=st.used%60;
+  result.innerHTML=`<h2>Your result for Set ${SET}</h2><p class="score">${S.toFixed(2)} <small>out of 100</small></p>
+  <p class="sub">${C} correct, ${W} wrong (−${(W*.25).toFixed(2)}), ${B} blank. Time used: ${m} min ${s} s.</p>
+  <div class="tablebox"><table class="brk"><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Marks</th></tr>${rows.map(r=>`<tr><td>${r.n}</td><td>${r.c}</td><td>${r.w}</td><td>${r.b}</td><td>${(r.c-r.w*.25).toFixed(2)}</td></tr>`).join("")}</table></div>
+  <p class="sub">The answer key now shows under every question.</p>
+  <button class="btn ghost" id="retake" type="button">Clear answers and retake this set</button>`;
+  result.classList.add("show");submitBtn.hidden=true;startBtn.hidden=true;
+  $("retake").onclick=()=>{st=fresh();save();openSet(SET);window.scrollTo(0,0)};
+}
+function resetSubmit(){armed=0;submitBtn.textContent="Submit test";submitBtn.classList.remove("danger")}
+function openSet(n){
+  clearInterval(tick);tick=null;SET=n;st=load(n);setSel.value=n;
+  Q=ALL.filter(r=>r[0]===n).map(r=>r.slice(1));
+  try{localStorage.setItem(KEY+"-current",n)}catch(e){}
+  resetSubmit();result.classList.remove("show");submitBtn.hidden=st.done;startBtn.hidden=st.done||!!st.start;
+  render();if(st.done)showResult();else if(st.start)startTimer();showClock();
+}
+paper.addEventListener("click",e=>{
+  const lab=e.target.closest(".opt");if(!lab||st.done)return;
+  const inp=lab.querySelector("input");if(e.target!==inp)e.preventDefault();
+  const i=+inp.dataset.q,j=+inp.dataset.o;
+  if(st.ans[i]===j)delete st.ans[i];else st.ans[i]=j;   // click the same bubble again to clear it
+  lab.parentNode.querySelectorAll(".opt").forEach((el,k)=>{const on=st.ans[i]===k;el.classList.toggle("sel",on);el.querySelector("input").checked=on});
+  save();updateCount();startTimer();resetSubmit();
+});
+startBtn.onclick=startTimer;
+setSel.onchange=()=>{openSet(+setSel.value);window.scrollTo(0,0)};
+submitBtn.onclick=()=>{
+  if(!Q.length)return;
+  if(armed&&Date.now()-armed<6000)return finish();
+  armed=Date.now();const blank=100-Object.keys(st.ans).length;
+  submitBtn.textContent=`Confirm submit (${blank} blank)`;submitBtn.classList.add("danger");
+  setTimeout(()=>{if(!st.done&&Date.now()-armed>=6000)resetSubmit()},6100);
+};
+paper.innerHTML='<p class="note">Loading 1,000 questions…</p>';
+fetch("questions.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  ALL=d;let n=1;try{n=+localStorage.getItem(KEY+"-current")||1}catch(e){}
+  openSet(n>=1&&n<=10?n:1);
+}).catch(()=>{paper.innerHTML='<p class="note">The question file did not load. Reload the page to try again.</p>'});
+</script>
+</body>
+</html>
