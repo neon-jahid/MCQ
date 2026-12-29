@@ -59,6 +59,14 @@
       {
         "id": "oct-gullivers-travels",
         "title": "Gulliver's Travels — বই পর্যালোচনা (Jonathan Swift)"
+      },
+      {
+        "id": "p8-noun-basics",
+        "title": "Noun ও Abstract Noun"
+      },
+      {
+        "id": "p8-prepositions-about-to-at",
+        "title": "Preposition-এর ব্যবহার: About থেকে At"
       }
     ]
   },
@@ -110,6 +118,18 @@
       {
         "id": "oct-sobjanta-shomser",
         "title": "সব জান্তা শমসের"
+      },
+      {
+        "id": "p8-upasarga",
+        "title": "উপসর্গ: সংজ্ঞা, প্রকারভেদ ও বাংলা উপসর্গ"
+      },
+      {
+        "id": "p8-sandhi",
+        "title": "সন্ধি: পরিচয় ও প্রকারভেদ"
+      },
+      {
+        "id": "p8-shabda",
+        "title": "শব্দ ও শব্দের শ্রেণিবিভাগ"
       }
     ]
   },
@@ -286,6 +306,30 @@
       {
         "id": "squaring-numbers-ending-in-5",
         "title": "যেসব সংখ্যার শেষে ৫ আছে, সেগুলোর বর্গ করার নিয়ম"
+      },
+      {
+        "id": "p8-algebra-cube-formulas",
+        "title": "বীজগণিত: ঘনের সূত্র ও মনে রাখার কৌশল"
+      },
+      {
+        "id": "p8-algebra-square-formulas",
+        "title": "বীজগণিত: বর্গের সূত্র ও মান নির্ণয়ের শর্টকাট"
+      },
+      {
+        "id": "p8-arithmetic-series",
+        "title": "সমান্তর ধারা: পদ, পদসংখ্যা ও সমষ্টি"
+      },
+      {
+        "id": "p8-cube-shortcuts",
+        "title": "ঘনের সূত্রে ভগ্নাংশ রাশির মান নির্ণয়ের শর্টকাট"
+      },
+      {
+        "id": "p8-equation-basics",
+        "title": "সমীকরণ: প্রাথমিক ধারণা ও টিপস"
+      },
+      {
+        "id": "p8-series-patterns",
+        "title": "ধারা: গুণোত্তর ধারা, ঘনের সমষ্টি ও প্যাটার্ন"
       }
     ]
   },
