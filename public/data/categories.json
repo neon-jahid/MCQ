@@ -1,0 +1,108 @@
+[
+  {
+    "id": "bank-it",
+    "name": "Bank IT",
+    "description": "IT and ICT posts in banks. Has the Bangladesh Bank Assistant Director (ICT) model tests.",
+    "files": [
+      "model-test.json"
+    ],
+    "sections": [
+      {
+        "id": "ict",
+        "name": "ICT",
+        "description": "Data structures, digital logic, algorithms, programming, DBMS, web, networking, OS, security, fintech, CBDC, data centre, cloud",
+        "subjects": [
+          "ict"
+        ]
+      },
+      {
+        "id": "iqmath",
+        "name": "IQ and Mathematics",
+        "description": "Quantitative and analytical ability",
+        "subjects": [
+          "math",
+          "iq"
+        ]
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "description": "Language",
+        "subjects": [
+          "english"
+        ]
+      },
+      {
+        "id": "bangla",
+        "name": "Bangla",
+        "description": "Language and literature",
+        "subjects": [
+          "bangla"
+        ]
+      },
+      {
+        "id": "gk",
+        "name": "General Knowledge",
+        "description": "Bangladesh and international affairs",
+        "subjects": [
+          "gk"
+        ]
+      }
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": "The 60-minute limit and the 0.25 negative mark are assumptions; check your admit card for the real rules."
+    },
+    "storageKey": "bbad2026-ict-model-test-v2"
+  },
+  {
+    "id": "bcs",
+    "name": "BCS",
+    "description": "BCS preliminary preparation.",
+    "files": [
+      "model-test.json",
+      "from-screenshots.json",
+      "qa-d.json",
+      "nov-2026.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.5,
+      "note": "The source prints no time limit; 60 minutes and 0.5 negative marking are assumptions."
+    }
+  },
+  {
+    "id": "primary",
+    "name": "Primary",
+    "description": "Primary school assistant teacher recruitment.",
+    "files": [
+      "model-test.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": "Combined model test. The source prints no time or negative marking; these are assumptions."
+    }
+  },
+  {
+    "id": "others",
+    "name": "Others",
+    "description": "Other job exams.",
+    "files": [
+      "current-affairs-2026-12.json",
+      "qa-a.json",
+      "qa-b.json",
+      "qa-c.json",
+      "qa-e.json",
+      "qa-f.json",
+      "nov-2026.json",
+      "p1.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  }
+]

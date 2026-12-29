@@ -1,0 +1,8 @@
+[
+  { "id": "bangla", "name": "Bangla", "description": "Grammar and literature" },
+  { "id": "english", "name": "English", "description": "Grammar, vocabulary and usage" },
+  { "id": "math", "name": "Math", "description": "Arithmetic, algebra and probability" },
+  { "id": "iq", "name": "IQ", "description": "Series, coding and reasoning" },
+  { "id": "gk", "name": "General Knowledge", "description": "Bangladesh and international affairs" },
+  { "id": "ict", "name": "ICT and Computer", "description": "Programming, data, networking, security and fintech" }
+]

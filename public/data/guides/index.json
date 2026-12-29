@@ -1,0 +1,267 @@
+[
+  {
+    "id": "english",
+    "name": "English Learning",
+    "description": "Study plan, tense, grammar rules and vocabulary.",
+    "lessons": [
+      {
+        "id": "plan",
+        "title": "কীভাবে পড়বেন"
+      },
+      {
+        "id": "parts-of-speech",
+        "title": "Parts of Speech"
+      },
+      {
+        "id": "tense",
+        "title": "Tense"
+      },
+      {
+        "id": "grammar-rules",
+        "title": "Agreement ও Preposition"
+      },
+      {
+        "id": "voice-narration",
+        "title": "Voice ও Narration"
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabulary ও Idioms"
+      },
+      {
+        "id": "runner-up",
+        "title": "Runner-up ও Runners-up: compound noun-এর plural"
+      },
+      {
+        "id": "prepositions-verb-forms",
+        "title": "Use of Prepositions and Verbs of Same Form"
+      },
+      {
+        "id": "spelling-confusing-words",
+        "title": "Important Spellings and Confusing Words"
+      },
+      {
+        "id": "athlete-sportsperson",
+        "title": "Athlete, Sportsperson, Sportsman ও Sportswoman-এর পার্থক্য"
+      },
+      {
+        "id": "correct-spellings",
+        "title": "বিসিএস ইংরেজি: শুদ্ধ বানানের শব্দ (Correctly Spelt Words)"
+      },
+      {
+        "id": "journal-magazine-newspaper",
+        "title": "Journal, Magazine ও Newspaper-এর পার্থক্য"
+      }
+    ]
+  },
+  {
+    "id": "bangla",
+    "name": "বাংলা শিক্ষা",
+    "description": "ব্যাকরণ ও সাহিত্যের গাইডলাইন।",
+    "lessons": [
+      {
+        "id": "plan",
+        "title": "কীভাবে পড়বেন"
+      },
+      {
+        "id": "borno-sondhi",
+        "title": "বর্ণ ও সন্ধি"
+      },
+      {
+        "id": "somas-karok",
+        "title": "সমাস ও কারক"
+      },
+      {
+        "id": "shobdo",
+        "title": "শব্দভান্ডার, বানান ও বাগধারা"
+      },
+      {
+        "id": "sahitto",
+        "title": "বাংলা সাহিত্য"
+      },
+      {
+        "id": "abu-ishaq",
+        "title": "আবু ইসহাক ও সূর্য-দীঘল বাড়ী"
+      },
+      {
+        "id": "bangla-short-technique",
+        "title": "বাংলা শর্ট টেকনিক: সমার্থক শব্দ, নজরুল ও রবীন্দ্রনাথ"
+      },
+      {
+        "id": "novel-vs-novella",
+        "title": "উপন্যাস নাকি উপন্যাসিকা"
+      },
+      {
+        "id": "godai-loskori-chal",
+        "title": "বাগধারার গল্প: গদাই লস্করি চাল"
+      }
+    ]
+  },
+  {
+    "id": "gk",
+    "name": "General Knowledge",
+    "description": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি।",
+    "lessons": [
+      {
+        "id": "plan",
+        "title": "কীভাবে পড়বেন"
+      },
+      {
+        "id": "muktijuddho",
+        "title": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ"
+      },
+      {
+        "id": "bangladesh",
+        "title": "ভূগোল ও সংবিধান"
+      },
+      {
+        "id": "international",
+        "title": "আন্তর্জাতিক সংস্থা ও দিবস"
+      },
+      {
+        "id": "written-questions",
+        "title": "লিখিত পরীক্ষার প্রশ্ন: রচনামূলক, টীকা ও সংক্ষিপ্ত প্রশ্ন"
+      },
+      {
+        "id": "district-units-max-min",
+        "title": "জেলাভিত্তিক প্রশাসনিক ইউনিট: সর্বাধিক ও সর্বনিম্ন"
+      },
+      {
+        "id": "folk-opera-dance-drama",
+        "title": "লোকনাট্য, গীতিনাট্য ও নৃত্যনাট্য"
+      },
+      {
+        "id": "bay-gulf-sea-ocean",
+        "title": "Bay, Gulf, Sea ও Ocean-এর পার্থক্য"
+      },
+      {
+        "id": "constitution",
+        "title": "জানা-অজানায় সংবিধান"
+      }
+    ]
+  },
+  {
+    "id": "current",
+    "name": "সাম্প্রতিক (নভেম্বর–ডিসেম্বর ২০২৬)",
+    "description": "ঘটনাপঞ্জি, পুরস্কার, দিবস ও বিশেষ ফিচার।",
+    "lessons": [
+      {
+        "id": "awards-2026",
+        "title": "পুরস্কার-সম্মাননা ২০২৬"
+      },
+      {
+        "id": "ballon-dor-2026",
+        "title": "ব্যালন ডি'অর ২০২৬"
+      },
+      {
+        "id": "events-oct-nov-2026",
+        "title": "তথ্যপ্রবাহ: ২৫ অক্টোবর – ২৫ নভেম্বর ২০২৬"
+      },
+      {
+        "id": "jatiyo-smritisoudho",
+        "title": "সংগ্রাম ও বিজয়ের স্মারক: জাতীয় স্মৃতিসৌধ"
+      },
+      {
+        "id": "november-days",
+        "title": "দিবস-প্রতিপাদ্য: নভেম্বর (২০২৬)"
+      },
+      {
+        "id": "seven-up-naming",
+        "title": "সেভেন আপ (7 Up)-এর নামকরণ"
+      },
+      {
+        "id": "nobel-2026",
+        "title": "নোবেল পুরস্কার ২০২৬"
+      },
+      {
+        "id": "division-stats",
+        "title": "বিভাগভিত্তিক সর্বাধিক ও সর্বনিম্ন প্রশাসনিক একক"
+      }
+    ]
+  },
+  {
+    "id": "science",
+    "name": "বিজ্ঞান ও প্রযুক্তি",
+    "description": "বিজ্ঞান ও প্রযুক্তির ছোট ছোট পাঠ।",
+    "lessons": [
+      {
+        "id": "milk-boiling",
+        "title": "দুধ গরম হলে উপচে পড়ে, কিন্তু পানি পড়ে না কেন?"
+      },
+      {
+        "id": "bacteria-virus",
+        "title": "ব্যাকটেরিয়া বনাম ভাইরাস"
+      },
+      {
+        "id": "lift-mirror",
+        "title": "লিফটে আয়না থাকে কেন?"
+      },
+      {
+        "id": "neutrino-icecube",
+        "title": "নিউট্রিনো ও আইসকিউব অবজারভেটরি"
+      },
+      {
+        "id": "organ-gland-vitamin",
+        "title": "কনফিউজিং প্রশ্ন: ভিটামিন, অঙ্গ-গ্রন্থি ও হাইড্রোজেন বোমা"
+      },
+      {
+        "id": "solar-jwst",
+        "title": "সৌরবিদ্যুৎ, সোলার প্যানেল ও জেমস ওয়েব টেলিস্কোপ"
+      },
+      {
+        "id": "cc-hp",
+        "title": "CC ও HP"
+      },
+      {
+        "id": "php",
+        "title": "PHP প্রোগ্রামিং ভাষা ও PHP2Shell"
+      },
+      {
+        "id": "egg-shell-colour",
+        "title": "ডিমের রং আলাদা কেন"
+      },
+      {
+        "id": "open-heart-surgery",
+        "title": "ওপেন হার্ট সার্জারি"
+      },
+      {
+        "id": "placenta",
+        "title": "অমরা (প্লাসেন্টা)"
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "name": "গণিত কৌশল",
+    "description": "গণিতের শর্টকাট ও নিয়ম।",
+    "lessons": [
+      {
+        "id": "squaring-numbers-ending-in-5",
+        "title": "যেসব সংখ্যার শেষে ৫ আছে, সেগুলোর বর্গ করার নিয়ম"
+      }
+    ]
+  },
+  {
+    "id": "career",
+    "name": "পরীক্ষা ও ক্যারিয়ার গাইডলাইন",
+    "description": "প্রস্তুতির কৌশল, ভাইভা, সিলেবাস ও নিয়োগ টিপস।",
+    "lessons": [
+      {
+        "id": "livestock-social-service",
+        "title": "প্রাণিসম্পদ ও সমাজসেবা অধিদপ্তর: নিয়োগ টিপসের তথ্যছক"
+      },
+      {
+        "id": "bcs-cadre-strategy",
+        "title": "প্রস্তুতি যখন বিসিএস ক্যাডার: কৌশল ও গাইডলাইন"
+      },
+      {
+        "id": "bcs-viva-competency",
+        "title": "বিসিএস ভাইভায় পরিবর্তন: কম্পিটেন্সি-বেজড ইন্টারভিউ"
+      },
+      {
+        "id": "cadet-syllabus",
+        "title": "ক্যাডেট কলেজ ভর্তি পরীক্ষা ২০২৭: নতুন মানবণ্টন"
+      }
+    ]
+  }
+]
