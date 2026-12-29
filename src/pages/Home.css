@@ -16,3 +16,6 @@
 .home .card .actions{margin-top:auto}
 .card h3{font-size:1.6rem}
 @media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.tracked{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin:12px 0 0;color:var(--muted)}
+.tracked b{color:var(--ink)}
+.tracked a{color:var(--accent);font-weight:700}

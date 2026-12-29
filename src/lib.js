@@ -1,3 +1,5 @@
+import { userKey } from './users.js'
+
 export const L = 'ABCDEF'
 export const url = (path) => import.meta.env.BASE_URL + 'data/' + path
 
@@ -43,3 +45,13 @@ export const sectionOf = (cat, q) => cat.sections.find((s) => s.subjects.include
 // questions of one set in section order; file order is kept inside a section
 export const questionsOfSet = (cat, n) =>
   cat.sections.flatMap((s) => cat.questions.filter((q) => q.set === n && s.subjects.includes(q.subject)))
+
+// model test answers: one localStorage entry per category and set
+export const baseKey = (cat) => userKey(cat.storageKey || `mcq-${cat.id}`)
+export const keyOf = (cat, n) => (n === 1 ? baseKey(cat) : `${baseKey(cat)}-s${n}`)
+export function savedTest(cat, n) {
+  try {
+    const j = JSON.parse(read(keyOf(cat, n)))
+    return j && j.ans ? j : null
+  } catch { return null }
+}

@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Options } from '../components/Question.jsx';
 import { L, allQuestions, setNumbers } from '../lib.js';
 import { GuideCards } from './Guide.jsx';
+import { record, summary } from '../tracker.js';
+import { currentUser } from '../users.js';
 import './Home.css';
 
 const num = (n) => n.toLocaleString('en-US');
@@ -160,6 +162,7 @@ function Warmup({ categories, subjects }) {
     const [subjectId, setSubjectId] = useState('');
     const [item, setItem] = useState(() => randomItem(poolOf('', '')));
     const [picked, setPicked] = useState();
+    const [stats, setStats] = useState(() => summary());
     if (!item) return null;
     const answered = picked !== undefined;
     const inCategory = poolOf(catId, '');
@@ -183,7 +186,10 @@ function Warmup({ categories, subjects }) {
                 picked={picked}
                 reveal={answered}
                 onPick={(j) => {
-                    if (!answered) setPicked(j);
+                    if (answered) return;
+                    setPicked(j);
+                    record(item, j === item.answer);
+                    setStats(summary());
                 }}
             />
             <div className='warm-foot'>
@@ -239,6 +245,13 @@ function Warmup({ categories, subjects }) {
                 </select>
             </div>
             {card}
+            <p className='tracked'>
+                <span>
+                    {currentUser() && <b>{currentUser()}: </b>}
+                    Warm-up questions tried: <b>{stats.total}</b>, right: <b>{stats.right}</b>, wrong: <b>{stats.wrong}</b>
+                </span>
+                <a href='#/progress'>{stats.total > 0 ? 'Take a test on them' : currentUser() ? 'Open my dashboard' : 'Set your name'}</a>
+            </p>
         </div>
     );
 }

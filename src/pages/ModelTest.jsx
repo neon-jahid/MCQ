@@ -2,21 +2,12 @@ import { useEffect, useRef, useState } from 'react'
 import { Options, QuestionText } from '../components/Question.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
 import SetPicker from '../components/SetPicker.jsx'
-import { L, questionsOfSet, read, sectionOf, setNumbers, write } from '../lib.js'
+import { L, baseKey, keyOf, questionsOfSet, read, savedTest, sectionOf, setNumbers, write } from '../lib.js'
 
 const fresh = () => ({ ans: {}, start: 0, done: false, used: 0 })
 const fmt = (t) => String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0')
 
-// saved progress: one localStorage entry per category and set
-const baseKey = (cat) => cat.storageKey || `mcq-${cat.id}`
-const keyOf = (cat, n) => (n === 1 ? baseKey(cat) : `${baseKey(cat)}-s${n}`)
-function load(cat, n) {
-  try {
-    const j = JSON.parse(read(keyOf(cat, n)))
-    if (j && j.ans) return j
-  } catch { /* ignore */ }
-  return fresh()
-}
+const load = (cat, n) => savedTest(cat, n) || fresh()
 
 export default function ModelTest({ cat }) {
   const sets = setNumbers(cat.questions)

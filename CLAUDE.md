@@ -20,6 +20,7 @@ Update this file when the structure or data format changes.
 | `src/pages/ModelTest.jsx` | timed exam, negative marking, result |
 | `src/pages/Reading.jsx` | set-wise questions with correct answer |
 | `src/pages/Study.jsx` | topic list; per topic "Read" or "Practice" (used by exams and subjects) |
+| `src/pages/Progress.jsx`, `src/tracker.js` | `#/progress` dashboard: warm-up record and test, model test scores. User names in `src/users.js` (no password; every saved key goes through `userKey`) |
 | `src/pages/Guide.jsx`, `src/components/Markdown.jsx` | learning guides |
 | `src/components/` | `Question.jsx`, `SetPicker.jsx`, `SectionHeading.jsx` |
 | `src/App.css`, `src/index.css` | styles; colour variables and dark theme in `index.css` |
@@ -31,7 +32,7 @@ Update this file when the structure or data format changes.
 | `legacy/index.html` | old single-file version, not used |
 
 Routes: `#/`, `#/<category>/test`, `#/<category>/reading`, `#/<category>/study[/<subject>/<topic>]`,
-`#/subject/<subject>[/<topic>]` (all exams together), `#/guide[/<guide>/<lesson>]`.
+`#/subject/<subject>[/<subject>/<topic>]` (all exams together), `#/guide[/<guide>/<lesson>]`.
 
 ## Data format
 Exam category entry in `categories.json`:
@@ -73,5 +74,7 @@ New lesson: add the `.md` file and list it in `guides/index.json`. Keep changing
   Four-option MCQs are in `others`, `bcs`, `primary`; answer-only questions and facts are in `<category>/qa-*.json`;
   articles and notes are guide lessons. Do not add these pages again.
 - `mcq/p1/` (30 images: science/health facts, sandhi list, Sub-Registrar 2003 MCQs): all in `others/p1.json`.
+- `mcq/p2/` (30 images: Pothik Sir BCS MCQs, samajseba suggestion MCQs, science facts): all in `bcs/p2.json` and `others/p2.json`.
+- `mcq/p3/` (20 images: Pothik Sir BCS GK MCQs 16-235): all in `bcs/p3.json`.
 - November 2026 issue, 40 page images directly in `mcq/` (`..._NNN.jpg`): all in. Questions are in `<category>/nov-2026.json`,
   the Combined Bank Job model test is `bank-it` set 11, university/medical/cadet material is in `others`.

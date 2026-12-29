@@ -4,13 +4,15 @@ import { allQuestions, loadBank, read, setNumbers, write } from './lib.js'
 import Guide from './pages/Guide.jsx'
 import Home from './pages/Home.jsx'
 import ModelTest from './pages/ModelTest.jsx'
+import Progress from './pages/Progress.jsx'
 import Reading from './pages/Reading.jsx'
 import Study from './pages/Study.jsx'
+import { currentUser } from './users.js'
 
 const THEME_KEY = 'bbad2026-ict-model-test-v2-theme'
 
 // address: #/ , #/<category>/<test|reading|study>[/<subject>/<topic>] ,
-// #/subject/<subject>[/<topic>] , #/guide[/<guide>/<lesson>]
+// #/subject/<subject>[/<subject>/<topic>] , #/guide[/<guide>/<lesson>] , #/progress
 const parse = () => location.hash.replace(/^#\/?/, '').split('/').map((p) => {
   try { return decodeURIComponent(p) } catch { return p }
 })
@@ -18,6 +20,7 @@ const parse = () => location.hash.replace(/^#\/?/, '').split('/').map((p) => {
 export default function App() {
   const [bank, setBank] = useState(null)
   const [error, setError] = useState(false)
+  const [user, setUser] = useState(currentUser) // pages are remounted when it changes
   const [route, setRoute] = useState(parse)
   const [theme, setTheme] = useState(() => read(THEME_KEY) || 'auto')
 
@@ -38,7 +41,7 @@ export default function App() {
   const [id, mode, subject, topic] = route
   const cat = bank?.categories.find((c) => c.id === id)
   const sub = id === 'subject' ? bank?.subjects.find((s) => s.id === mode) : null
-  const isHome = bank && !cat && !sub && id !== 'guide'
+  const isHome = bank && !cat && !sub && id !== 'guide' && id !== 'progress'
 
   return (
     <div className={'app' + (isHome ? ' full' : '')}>
@@ -48,6 +51,7 @@ export default function App() {
           <a key={c.id} href={`#/${c.id}`} className={cat === c ? 'on' : ''} aria-current={cat === c ? 'page' : undefined}>{c.name}</a>
         ))}
         <span className="spacer" />
+        <a href="#/progress" className={id === 'progress' ? 'on' : ''}>Dashboard</a>
         <a href="#/guide" className={id === 'guide' ? 'on' : ''}>Learning guides</a>
         <select className="theme" value={theme} onChange={(e) => setTheme(e.target.value)} aria-label="Theme">
           <option value="light">☀ Light</option>
@@ -56,12 +60,15 @@ export default function App() {
         </select>
       </div>
 
+      <div key={user}>
       {error ? <p className="note wrap">The question files did not load. Reload the page to try again.</p>
         : !bank ? <p className="note wrap">Loading questions…</p>
         : cat ? <Category key={cat.id} cat={cat} mode={mode} subject={subject} topic={topic} />
-        : sub ? <Subject key={sub.id} bank={bank} subject={sub} topic={subject} />
+        : sub ? <Subject key={sub.id} bank={bank} subject={sub} topic={topic} />
+        : id === 'progress' ? <Progress bank={bank} onUser={setUser} />
         : id === 'guide' ? <Guide guides={bank.guides} id={mode} lesson={subject} />
         : <Home bank={bank} />}
+      </div>
 
       <footer className="wrap">Practice material prepared for self-study. Check the latest circular for the official syllabus and marks distribution.</footer>
     </div>

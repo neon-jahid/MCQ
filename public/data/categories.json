@@ -64,7 +64,9 @@
       "model-test.json",
       "from-screenshots.json",
       "qa-d.json",
-      "nov-2026.json"
+      "nov-2026.json",
+      "p2.json",
+      "p3.json"
     ],
     "test": {
       "minutes": 60,
@@ -97,7 +99,8 @@
       "qa-e.json",
       "qa-f.json",
       "nov-2026.json",
-      "p1.json"
+      "p1.json",
+      "p2.json"
     ],
     "test": {
       "minutes": 60,
