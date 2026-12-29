@@ -51,6 +51,14 @@
       {
         "id": "journal-magazine-newspaper",
         "title": "Journal, Magazine ও Newspaper-এর পার্থক্য"
+      },
+      {
+        "id": "oct-block-vs-blog",
+        "title": "ব্লক ও ব্লগ-এর পার্থক্য"
+      },
+      {
+        "id": "oct-gullivers-travels",
+        "title": "Gulliver's Travels — বই পর্যালোচনা (Jonathan Swift)"
       }
     ]
   },
@@ -94,6 +102,14 @@
       {
         "id": "godai-loskori-chal",
         "title": "বাগধারার গল্প: গদাই লস্করি চাল"
+      },
+      {
+        "id": "oct-poetic-drama",
+        "title": "কাব্যনাটক, নাট্যকাব্য ও গীতিনাট্য"
+      },
+      {
+        "id": "oct-sobjanta-shomser",
+        "title": "সব জান্তা শমসের"
       }
     ]
   },
@@ -137,12 +153,24 @@
       {
         "id": "constitution",
         "title": "জানা-অজানায় সংবিধান"
+      },
+      {
+        "id": "oct-biosphere-reserve",
+        "title": "বায়োস্ফিয়ার রিজার্ভ (Biosphere Reserve)"
+      },
+      {
+        "id": "oct-shikha-anirban-chirantan",
+        "title": "শিখা অনির্বাণ ও শিখা চিরন্তন"
+      },
+      {
+        "id": "oct-largest-smallest-units",
+        "title": "আয়তন ও জনসংখ্যায় বাংলাদেশের বৃহত্তম ও ক্ষুদ্রতম প্রশাসনিক একক (অক্টোবর ২০২৬)"
       }
     ]
   },
   {
     "id": "current",
-    "name": "সাম্প্রতিক (নভেম্বর–ডিসেম্বর ২০২৬)",
+    "name": "সাম্প্রতিক (অক্টোবর–ডিসেম্বর ২০২৬)",
     "description": "ঘটনাপঞ্জি, পুরস্কার, দিবস ও বিশেষ ফিচার।",
     "lessons": [
       {
@@ -227,6 +255,26 @@
       {
         "id": "placenta",
         "title": "অমরা (প্লাসেন্টা)"
+      },
+      {
+        "id": "oct-chin-harmonization",
+        "title": "চিন হারমোনাইজেশন কী?"
+      },
+      {
+        "id": "oct-mouth-taping",
+        "title": "মাউথ টেপিং কী?"
+      },
+      {
+        "id": "oct-why-60-minutes",
+        "title": "এক ঘণ্টায় ৬০ মিনিট হয় কেন?"
+      },
+      {
+        "id": "oct-cc-horsepower",
+        "title": "CC ও HP (হর্সপাওয়ার)"
+      },
+      {
+        "id": "oct-virtual-reality",
+        "title": "ভার্চুয়াল রিয়েলিটি (Virtual Reality)"
       }
     ]
   },

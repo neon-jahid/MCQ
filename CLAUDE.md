@@ -77,5 +77,6 @@ New lesson: add the `.md` file and list it in `guides/index.json`. Keep changing
 - `mcq/p1/` (30 images: science/health facts, sandhi list, Sub-Registrar 2003 MCQs): all in `others/p1.json`.
 - `mcq/p2/` (30 images: Pothik Sir BCS MCQs, samajseba suggestion MCQs, science facts): all in `bcs/p2.json` and `others/p2.json`.
 - `mcq/p3/` (20 images: Pothik Sir BCS GK MCQs 16-235): all in `bcs/p3.json`.
+- October 2026 issue (`mcq/p4/`, 15 two-page scans): all in `others/oct-2026.json` and `oct-*` guide lessons.
 - November 2026 issue, 40 page images directly in `mcq/` (`..._NNN.jpg`): all in. Questions are in `<category>/nov-2026.json`,
   the Combined Bank Job model test is `bank-it` set 11, university/medical/cadet material is in `others`.

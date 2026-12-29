@@ -100,7 +100,8 @@
       "qa-f.json",
       "nov-2026.json",
       "p1.json",
-      "p2.json"
+      "p2.json",
+      "oct-2026.json"
     ],
     "test": {
       "minutes": 60,
