@@ -1,0 +1,104 @@
+/* phone layout. imported after the page styles so these rules win */
+.tabs,.exams{display:contents}
+.nav a.home-tab,.tabs svg{display:none}
+
+@media (max-width:700px){
+  body{font-size:16px}
+  .wrap,.app.full .wrap{padding-left:12px;padding-right:12px}
+
+  /* top: name and theme, then the exams. main pages move to a bar at the bottom */
+  .nav,.app.full .nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding-top:8px;padding-bottom:8px}
+  .nav a.brand{grid-area:1/1;margin:0;font-size:1.25rem}
+  .nav .spacer{display:none}
+  .theme select,select.theme{grid-area:1/2;min-height:40px;font-size:16px}
+  .exams{display:flex;grid-area:2/1/3/3;gap:6px;overflow-x:auto;scrollbar-width:none}
+  .nav .exams a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;min-height:40px;padding:4px 10px;background:var(--card);border:1px solid var(--line);border-radius:99px}
+  .nav .exams a.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
+  .nav .tabs a,.nav a.home-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;padding:4px;font-size:.8rem;line-height:1.2}
+  .tabs svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  footer.wrap{padding-top:24px;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+
+  header.top{padding:14px 0 4px}
+  header.top h1{font-size:1.75rem}
+  h2.sec{font-size:1.35rem;margin:26px 0 12px;scroll-margin-top:128px}
+  #result{scroll-margin-top:128px;padding:16px}
+
+  /* switches and chip rows stay on one line */
+  nav.modes{display:flex;flex-wrap:nowrap;gap:2px}
+  nav.modes a,nav.modes button{flex:1;display:flex;align-items:center;justify-content:center;min-height:42px;padding:4px 6px;text-align:center;font-size:.92rem;line-height:1.3}
+  nav.secs{position:relative;flex-wrap:nowrap;overflow-x:auto;margin:0 -12px 10px;padding:4px 12px;scrollbar-width:none}
+  nav.secs a,nav.secs button{flex:none;display:inline-flex;align-items:center;min-height:40px;white-space:nowrap}
+
+  /* model test */
+  .bar{gap:6px 10px;padding:8px 10px;margin-left:-4px;margin-right:-4px;box-shadow:0 4px 12px rgb(0 0 0 / .1)}
+  .bar .spacer{display:none}
+  .clock{font-size:1.3rem}
+  .bar .count{flex:1 0 calc(100% - 100px);font-size:.9rem}
+  .bar .btn{flex:1 1 40%;min-height:40px;padding:2px 10px}
+  .rules{grid-template-columns:1fr 1fr;gap:6px}
+  .rules li{padding:8px 10px;line-height:1.35}
+  .rules b{font-size:1.05rem}
+  .note{font-size:.9rem}
+  .pick select{flex:1;min-width:0;font-size:16px}
+
+  .q{padding:14px 12px;margin-bottom:10px}
+  .qt{font-size:1.05rem;gap:6px;margin-bottom:12px}
+  .qn{min-width:1.8ch}
+  .opt{padding:8px 10px;gap:10px}
+  .search{max-width:none;font-size:16px}
+  .back a{display:inline-block;padding:8px 0}
+  .pager .btn{flex:1 0 100%;padding:8px 14px;text-align:center}
+  .pager span{display:none}
+  .lesson{padding:6px 14px 18px}
+  .lesson h2{font-size:1.45rem}
+  .lesson h3{font-size:1.15rem}
+  .lesson ul,.lesson ol{padding-left:22px}
+  .lesson th,.lesson td{padding:6px 8px;overflow-wrap:anywhere}
+
+  /* home */
+  .hero-grid{padding-top:18px;padding-bottom:22px;gap:20px}
+  .hero h1{font-size:1.9rem}
+  .lead{margin:8px 0 14px}
+  .hero .actions .btn{flex:1}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px;text-align:center}
+  .stats dd{font-size:1.35rem}
+  .stats dt{font-size:.78rem}
+  .home .pick{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px}
+  .home .pick select{width:100%}
+  .q.warm{padding:14px 12px}
+  .warm-foot .btn{flex:1 0 100%}
+  .tracked{font-size:.92rem}
+  .tracked a{display:inline-block;padding:6px 0}
+  .card h3{font-size:1.4rem}
+  .home .card .actions,.card .actions{display:grid;grid-template-columns:1fr 1fr}
+  .card .actions .btn{padding:4px 8px;text-align:center;line-height:1.3}
+  .card .actions .btn:first-child:nth-last-child(odd){grid-column:1/-1}
+  .tiles{gap:10px}
+  .tile{padding:12px 14px}
+  .tile b{font-size:1.2rem}
+
+  /* dashboard */
+  .hello{padding-top:14px}
+  .hello h1{font-size:1.6rem}
+  .panel{padding:14px;margin:10px 0}
+  .panel h2{font-size:1.2rem}
+  .numbers{grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+  .numbers div{padding:10px 14px}
+  .numbers dd{font-size:1.8rem}
+  .choices .btn{flex:1 0 100%}
+  .week{gap:4px}
+  .who label{flex:1 0 100%}
+  .who input{flex:1 1 0;min-width:0;max-width:none}
+  .who-list button{min-height:40px}
+  .subjects a{padding:4px 0 4px 12px}
+  details.switch summary{padding:8px 0}
+  .brk th,.brk td{padding:6px 4px;font-size:.9rem}
+}
+
+/* phone held sideways, small tablet: keep the top menu on one line */
+@media (min-width:701px) and (max-width:900px){
+  .nav,.app.full .nav{gap:4px 2px}
+  .nav a,.app.full .nav a{font-size:.9rem;padding-left:7px;padding-right:7px}
+  .nav a.brand{margin-right:4px;padding-left:0;font-size:1.15rem}
+}

@@ -8,6 +8,7 @@ import Progress from './pages/Progress.jsx'
 import Reading from './pages/Reading.jsx'
 import Study from './pages/Study.jsx'
 import { currentUser } from './users.js'
+import './mobile.css'
 
 const THEME_KEY = 'bbad2026-ict-model-test-v2-theme'
 
@@ -47,12 +48,18 @@ export default function App() {
     <div className={'app' + (isHome ? ' full' : '')}>
       <div className="nav wrap">
         <a className="brand" href="#/">MCQ Test</a>
-        {bank?.categories.map((c) => (
-          <a key={c.id} href={`#/${c.id}`} className={cat === c ? 'on' : ''} aria-current={cat === c ? 'page' : undefined}>{c.name}</a>
-        ))}
+        <div className="exams">
+          {bank?.categories.map((c) => (
+            <a key={c.id} href={`#/${c.id}`} className={cat === c ? 'on' : ''} aria-current={cat === c ? 'page' : undefined}>{c.name}</a>
+          ))}
+        </div>
         <span className="spacer" />
-        <a href="#/progress" className={id === 'progress' ? 'on' : ''}>Dashboard</a>
-        <a href="#/guide" className={id === 'guide' ? 'on' : ''}>Learning guides</a>
+        {/* on phones this is the bar at the bottom of the screen */}
+        <div className="tabs">
+          <a href="#/" className={'home-tab' + (isHome ? ' on' : '')}><Icon d="M4 11l8-7 8 7M6 10v10h12V10" />Home</a>
+          <a href="#/progress" className={id === 'progress' ? 'on' : ''}><Icon d="M5 20v-7M12 20V5M19 20v-10" />Dashboard</a>
+          <a href="#/guide" className={id === 'guide' ? 'on' : ''}><Icon d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6z" />Learning guides</a>
+        </div>
         <select className="theme" value={theme} onChange={(e) => setTheme(e.target.value)} aria-label="Theme">
           <option value="light">☀ Light</option>
           <option value="dark">☾ Dark</option>
@@ -74,6 +81,8 @@ export default function App() {
     </div>
   )
 }
+
+const Icon = ({ d }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>
 
 function Category({ cat, mode, subject, topic }) {
   const hasSets = setNumbers(cat.questions).length > 0

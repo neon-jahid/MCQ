@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Markdown from '../components/Markdown.jsx'
 import { loadText } from '../lib.js'
 
@@ -38,12 +38,18 @@ function Lesson({ guide, index }) {
   useEffect(() => {
     loadText(`guides/${guide.id}/${lesson.id}.md`).then(setText).catch(() => setText('এই lesson লোড হয়নি। পেজটি reload করুন।'))
   }, [guide.id, lesson.id])
+  // on phones the lesson list is one scrolling row: bring the open lesson into view
+  const list = useRef(null)
+  useEffect(() => {
+    const row = list.current, on = row.querySelector('.on')
+    row.scrollLeft = on.offsetLeft - (row.clientWidth - on.offsetWidth) / 2
+  }, [])
   const link = (l) => `#/guide/${guide.id}/${l.id}`
   const prev = guide.lessons[index - 1], next = guide.lessons[index + 1]
   return (
     <main className="wrap">
       <header className="top"><h1>{guide.name}</h1></header>
-      <nav className="secs" aria-label="Lessons">
+      <nav className="secs" aria-label="Lessons" ref={list}>
         {guide.lessons.map((l, i) => (
           <a key={l.id} href={link(l)} className={i === index ? 'on' : ''} aria-current={i === index ? 'page' : undefined}>{i + 1}. {l.title}</a>
         ))}

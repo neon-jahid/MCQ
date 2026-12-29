@@ -23,6 +23,7 @@ Update this file when the structure or data format changes.
 | `src/pages/Progress.jsx`, `src/tracker.js` | `#/progress` dashboard: warm-up record and test, model test scores. User names in `src/users.js` (no password; every saved key goes through `userKey`) |
 | `src/pages/Guide.jsx`, `src/components/Markdown.jsx` | learning guides |
 | `src/components/` | `Question.jsx`, `SetPicker.jsx`, `SectionHeading.jsx` |
+| `src/mobile.css` | phone layout (max-width 700px), bottom tab bar; loaded after all other styles |
 | `src/App.css`, `src/index.css` | styles; colour variables and dark theme in `index.css` |
 | `public/data/categories.json` | exam categories: `bank-it`, `bcs`, `primary`, `others` |
 | `public/data/subjects.json` | shared subjects: `bangla`, `english`, `math`, `iq`, `gk`, `ict` |

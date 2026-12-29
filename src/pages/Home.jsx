@@ -196,6 +196,7 @@ function Warmup({ categories, subjects }) {
                 <p
                     className='verdict'
                     aria-live='polite'>
+                    {!answered && 'Choose an option to check your answer.'}
                     {answered && item.unverified && '(উত্তরটি যাচাই করা যায়নি) '}
                     {answered && (
                         <>
