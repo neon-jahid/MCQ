@@ -40,6 +40,15 @@ export const allQuestions = (bank) => bank.categories.flatMap((c) => c.questions
 export const setNumbers = (questions) =>
   [...new Set(questions.map((q) => q.set).filter(Boolean))].sort((a, b) => a - b)
 
+export function shuffle(list) {
+  const a = [...list]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
 export const sectionOf = (cat, q) => cat.sections.find((s) => s.subjects.includes(q.subject))
 
 // questions of one set in section order; file order is kept inside a section

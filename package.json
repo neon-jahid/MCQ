@@ -8,6 +8,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "check": "node scripts/check-data.mjs",
+    "add": "node scripts/add-questions.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

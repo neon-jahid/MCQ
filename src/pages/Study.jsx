@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { AnswerCard, Options, QuestionText, RevealCard } from '../components/Question.jsx'
 import { L } from '../lib.js'
+import { record } from '../tracker.js'
 
 // no subject/topic in the address: show the topic list. otherwise show that topic.
 export default function Study({ cat, base, subject, topic }) {
@@ -54,7 +55,11 @@ function Topic({ cat, base, subject, topic }) {
   const [limit, setLimit] = useState(100)
   const [find, setFind] = useState('')
   const items = cat.questions.filter((q) => q.subject === subject && (q.topic || 'Other') === topic)
-  const pick = (i, j) => setPicks((p) => (p[i] === undefined ? { ...p, [i]: j } : p))
+  const pick = (i, j) => {
+    if (picks[i] !== undefined) return
+    record(items[i], items[i].answer === j)
+    setPicks({ ...picks, [i]: j })
+  }
   const done = Object.keys(picks).length
   const correct = Object.entries(picks).filter(([i, j]) => items[i].answer === j).length
   const want = find.trim().toLowerCase()

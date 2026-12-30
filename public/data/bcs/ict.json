@@ -1,0 +1,6 @@
+[
+{"subject":"ict","topic":"Computer and ICT","q":"নিচের কোন মেমোরিটি Non-volatile?","options":["SRAM","DRAM","ROM","ওপরের সব কটি"],"answer":2,"explanation":"ROM বিদ্যুৎ বন্ধ হলেও তথ্য ধরে রাখে; SRAM ও DRAM volatile।"},
+{"subject":"ict","topic":"Computer and ICT","q":"কম্পিউটারে কোনটি নেই?","options":["দীর্ঘ সময় কাজ করার ক্ষমতা","নির্ভুল কাজ করার ক্ষমতা","স্মৃতি","বুদ্ধি"],"answer":3,"explanation":"","source":"খাদ্য অধিদপ্তরে ওয়ার্ক এ্যাসিটেন্ট পদে নিয়োগ-২০১৭"},
+{"subject":"ict","topic":"Computer and ICT","q":"\"SIM\" এর পূর্ণরূপ কী?","options":["Single intensive","Subscriber Identity Module","Spot Identity Module","Small Iniative Module"],"answer":1,"explanation":"","source":"BCS উড়াল"},
+{"subject":"ict","topic":"Emerging technologies","q":"AI-এর সংগে কোনটি সম্পর্ক যুক্ত?","options":["সবগুলোই","4IR","Digital Service","Cloud server"],"answer":0,"explanation":"","source":"BCS উড়াল"}
+]

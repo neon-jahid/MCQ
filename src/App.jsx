@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import ToTop from './components/ToTop.jsx'
 import { allQuestions, loadBank, read, setNumbers, write } from './lib.js'
 import Guide from './pages/Guide.jsx'
 import Home from './pages/Home.jsx'
 import ModelTest from './pages/ModelTest.jsx'
 import Progress from './pages/Progress.jsx'
+import QuickQuiz from './pages/QuickQuiz.jsx'
 import Reading from './pages/Reading.jsx'
+import Saved from './pages/Saved.jsx'
+import Search from './pages/Search.jsx'
 import Study from './pages/Study.jsx'
 import { currentUser } from './users.js'
 import './mobile.css'
@@ -13,7 +17,7 @@ import './mobile.css'
 const THEME_KEY = 'bbad2026-ict-model-test-v2-theme'
 
 // address: #/ , #/<category>/<test|reading|study>[/<subject>/<topic>] ,
-// #/subject/<subject>[/<subject>/<topic>] , #/guide[/<guide>/<lesson>] , #/progress
+// #/subject/<subject>[/<subject>/<topic>] , #/guide[/<guide>/<lesson>] , #/progress , #/search[/<words>] , #/quiz , #/saved
 const parse = () => location.hash.replace(/^#\/?/, '').split('/').map((p) => {
   try { return decodeURIComponent(p) } catch { return p }
 })
@@ -42,7 +46,7 @@ export default function App() {
   const [id, mode, subject, topic] = route
   const cat = bank?.categories.find((c) => c.id === id)
   const sub = id === 'subject' ? bank?.subjects.find((s) => s.id === mode) : null
-  const isHome = bank && !cat && !sub && id !== 'guide' && id !== 'progress'
+  const isHome = bank && !cat && !sub && id !== 'guide' && id !== 'progress' && id !== 'search' && id !== 'quiz' && id !== 'saved'
 
   return (
     <div className={'app' + (isHome ? ' full' : '')}>
@@ -57,13 +61,16 @@ export default function App() {
         {/* on phones this is the bar at the bottom of the screen */}
         <div className="tabs">
           <a href="#/" className={'home-tab' + (isHome ? ' on' : '')}><Icon d="M4 11l8-7 8 7M6 10v10h12V10" />Home</a>
+          <a href="#/quiz" className={id === 'quiz' ? 'on' : ''}><Icon d="M13 3L5 14h6l-1 7 9-11h-6z" />Quiz</a>
+          <a href="#/search" className={id === 'search' ? 'on' : ''}><Icon d="M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l4 4" />Search</a>
+          <a href="#/saved" className={id === 'saved' ? 'on' : ''}><Icon d="M6 4h12v17l-6-4-6 4z" />Saved</a>
           <a href="#/progress" className={id === 'progress' ? 'on' : ''}><Icon d="M5 20v-7M12 20V5M19 20v-10" />Dashboard</a>
-          <a href="#/guide" className={id === 'guide' ? 'on' : ''}><Icon d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6z" />Learning guides</a>
+          <a href="#/guide" className={id === 'guide' ? 'on' : ''}><Icon d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6z" />Guides</a>
         </div>
-        <select className="theme" value={theme} onChange={(e) => setTheme(e.target.value)} aria-label="Theme">
-          <option value="light">☀ Light</option>
-          <option value="dark">☾ Dark</option>
-          <option value="auto">◐ Auto</option>
+        <select className="theme" value={theme} onChange={(e) => setTheme(e.target.value)} aria-label="Theme" title="Theme: light, dark or auto">
+          <option value="light">☀</option>
+          <option value="dark">☾</option>
+          <option value="auto">◐</option>
         </select>
       </div>
 
@@ -73,10 +80,14 @@ export default function App() {
         : cat ? <Category key={cat.id} cat={cat} mode={mode} subject={subject} topic={topic} />
         : sub ? <Subject key={sub.id} bank={bank} subject={sub} topic={topic} />
         : id === 'progress' ? <Progress bank={bank} onUser={setUser} />
+        : id === 'search' ? <Search bank={bank} start={mode} />
+        : id === 'quiz' ? <QuickQuiz bank={bank} />
+        : id === 'saved' ? <Saved bank={bank} />
         : id === 'guide' ? <Guide guides={bank.guides} id={mode} lesson={subject} />
         : <Home bank={bank} />}
       </div>
 
+      <ToTop />
       <footer className="wrap">Practice material prepared for self-study. Check the latest circular for the official syllabus and marks distribution.</footer>
     </div>
   )

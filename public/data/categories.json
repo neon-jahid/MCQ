@@ -57,18 +57,35 @@
     "storageKey": "bbad2026-ict-model-test-v2"
   },
   {
+    "id": "bank",
+    "name": "Bank Job",
+    "description": "General bank officer, cash and assistant posts.",
+    "files": [
+      "bangla.json",
+      "english.json",
+      "math.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  },
+  {
     "id": "bcs",
     "name": "BCS",
     "description": "BCS preliminary preparation.",
     "files": [
       "model-test.json",
-      "from-screenshots.json",
-      "qa-d.json",
-      "nov-2026.json",
-      "p2.json",
-      "p3.json",
-      "p5.json",
-      "p8.json"
+      "bangla.json",
+      "english.json",
+      "math.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
     ],
     "test": {
       "minutes": 60,
@@ -81,7 +98,13 @@
     "name": "Primary",
     "description": "Primary school assistant teacher recruitment.",
     "files": [
-      "model-test.json"
+      "model-test.json",
+      "math.json",
+      "bangla.json",
+      "english.json",
+      "gk.json",
+      "ict.json",
+      "iq.json"
     ],
     "test": {
       "minutes": 60,
@@ -90,22 +113,87 @@
     }
   },
   {
+    "id": "ntrca",
+    "name": "NTRCA",
+    "description": "Teacher registration exam.",
+    "files": [
+      "math.json",
+      "gk.json",
+      "ict.json",
+      "iq.json",
+      "bangla.json",
+      "english.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  },
+  {
+    "id": "govt",
+    "name": "Govt Job",
+    "description": "Ministry, department and grade 11 to 20 posts.",
+    "files": [
+      "bangla.json",
+      "english.json",
+      "math.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  },
+  {
+    "id": "health",
+    "name": "Health",
+    "description": "Medical officer, nurse and health posts.",
+    "files": [
+      "bangla.json",
+      "english.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  },
+  {
+    "id": "admission",
+    "name": "Admission",
+    "description": "University, medical and cadet admission.",
+    "files": [
+      "bangla.json",
+      "english.json",
+      "math.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
+    ],
+    "test": {
+      "minutes": 60,
+      "negative": 0.25,
+      "note": ""
+    }
+  },
+  {
     "id": "others",
     "name": "Others",
-    "description": "Other job exams.",
+    "description": "Current affairs, suggestions and mixed practice.",
     "files": [
-      "current-affairs-2026-12.json",
-      "qa-a.json",
-      "qa-b.json",
-      "qa-c.json",
-      "qa-e.json",
-      "qa-f.json",
-      "nov-2026.json",
-      "p1.json",
-      "p2.json",
-      "oct-2026.json",
-      "p6.json",
-      "p8.json"
+      "bangla.json",
+      "english.json",
+      "math.json",
+      "iq.json",
+      "gk.json",
+      "ict.json"
     ],
     "test": {
       "minutes": 60,

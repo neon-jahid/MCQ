@@ -67,6 +67,38 @@
       {
         "id": "p8-prepositions-about-to-at",
         "title": "Preposition-এর ব্যবহার: About থেকে At"
+      },
+      {
+        "id": "sep-common-mistakes",
+        "title": "Some Important Common Mistakes"
+      },
+      {
+        "id": "sep-little-a-little",
+        "title": "Little, A little ও The little-এর পার্থক্য"
+      },
+      {
+        "id": "june-macbeth-romeo",
+        "title": "Macbeth ও Romeo and Juliet"
+      },
+      {
+        "id": "june-short-notes",
+        "title": "Short Notes: Digital Twin, Paycheck to Pay, Screen Time"
+      },
+      {
+        "id": "p12-number",
+        "title": "Number: Singular থেকে Plural"
+      },
+      {
+        "id": "may-telltale-sign",
+        "title": "Telltale sign"
+      },
+      {
+        "id": "apr-idiom-history",
+        "title": "Idiom-এর ইতিবৃত্ত"
+      },
+      {
+        "id": "apr-letters-and-sounds",
+        "title": "২৬ বর্ণে হয় না কাজ: ইংরেজি বর্ণ ও ধ্বনি"
       }
     ]
   },
@@ -130,6 +162,26 @@
       {
         "id": "p8-shabda",
         "title": "শব্দ ও শব্দের শ্রেণিবিভাগ"
+      },
+      {
+        "id": "sep-satta-sattwa-swatwa",
+        "title": "সত্তা, সত্ত্ব ও স্বত্ব-এর পার্থক্য"
+      },
+      {
+        "id": "sep-bhutapeksha",
+        "title": "ভূতাপেক্ষ শব্দের অর্থ ও ব্যবহার"
+      },
+      {
+        "id": "p12-biram-chinho",
+        "title": "বিরাম চিহ্নের ব্যবহার"
+      },
+      {
+        "id": "p12-dhwani-byakaran",
+        "title": "বাংলা ব্যাকরণ গ্রন্থ ও ধ্বনি"
+      },
+      {
+        "id": "p12-nazrul",
+        "title": "কাজী নজরুল ইসলাম: জীবন ও প্রথম প্রকাশিত রচনা"
       }
     ]
   },
@@ -185,12 +237,132 @@
       {
         "id": "oct-largest-smallest-units",
         "title": "আয়তন ও জনসংখ্যায় বাংলাদেশের বৃহত্তম ও ক্ষুদ্রতম প্রশাসনিক একক (অক্টোবর ২০২৬)"
+      },
+      {
+        "id": "sep-country-names",
+        "title": "দেশের নাম পরিবর্তন"
+      },
+      {
+        "id": "sep-capitals",
+        "title": "বিকল্প ও পরিবর্তিত রাজধানী"
+      },
+      {
+        "id": "sep-unga",
+        "title": "জাতিসংঘ সাধারণ পরিষদ (UNGA)"
+      },
+      {
+        "id": "sep-phosphate-diplomacy",
+        "title": "ফসফেট কূটনীতি"
+      },
+      {
+        "id": "sep-viking",
+        "title": "ভাইকিং"
+      },
+      {
+        "id": "sep-tin-bin",
+        "title": "TIN ও BIN"
+      },
+      {
+        "id": "sep-racism-sexism-classism",
+        "title": "Racism, Sexism, Classism: বৈষম্যের ৩টি রূপ"
+      },
+      {
+        "id": "sep-shadow-fleet",
+        "title": "শ্যাডো ফ্লিট"
+      },
+      {
+        "id": "sep-var-drs",
+        "title": "VAR ও DRS"
+      },
+      {
+        "id": "p9-bangladesh-shortcuts",
+        "title": "বাংলাদেশ বিষয়াবলি: টেকনিক ও শর্টকাট"
+      },
+      {
+        "id": "june-straits-canals",
+        "title": "বিশ্ব অর্থনীতিতে প্রণালি ও খাল"
+      },
+      {
+        "id": "june-white-black-gold",
+        "title": "হোয়াইট গোল্ড ও ব্ল্যাক গোল্ড"
+      },
+      {
+        "id": "june-sos-village",
+        "title": "শিশুপল্লী (SOS)"
+      },
+      {
+        "id": "june-happiness-day",
+        "title": "বিশ্ব সুখ দিবস"
+      },
+      {
+        "id": "june-black-bengal-goat",
+        "title": "ব্ল্যাক বেঙ্গল ছাগল"
+      },
+      {
+        "id": "p12-bhasha-andolon-1948",
+        "title": "লাহোর প্রস্তাব ও ১৯৪৮-এর ভাষা আন্দোলন"
+      },
+      {
+        "id": "p12-songbidhan-tofsil",
+        "title": "বাংলাদেশ সংবিধান: তফসিল ও ভাগ"
+      },
+      {
+        "id": "may-monroe-doctrine",
+        "title": "মনরো ডকট্রিন"
+      },
+      {
+        "id": "may-broccoli",
+        "title": "ব্রকলি"
+      },
+      {
+        "id": "may-first-hollywood-film-in-bangladesh",
+        "title": "বাংলাদেশে চিত্রায়িত প্রথম হলিউড চলচ্চিত্র"
+      },
+      {
+        "id": "may-leidenfrost",
+        "title": "লিডেনফ্রস্ট প্রভাব: গরম কড়াইয়ে পানির ফোঁটা নাচে কেন"
+      },
+      {
+        "id": "may-sea-water-salinity",
+        "title": "সাগরের পানি লবণাক্ত, কিন্তু নদীর পানি নয় কেন"
+      },
+      {
+        "id": "may-swadhin-bangla-betar",
+        "title": "স্বাধীন বাংলা বেতার কেন্দ্র"
+      },
+      {
+        "id": "may-tormuj-lal",
+        "title": "তরমুজ কেন লাল হয়"
+      },
+      {
+        "id": "apr-barman-bagdi-bhumij",
+        "title": "বর্মণ, বাগদী ও ভূমিজ নৃ-গোষ্ঠী"
+      },
+      {
+        "id": "apr-buffer-zone-buffer-state",
+        "title": "বাফার জোন ও বাফার স্টেট"
+      },
+      {
+        "id": "apr-lender-of-last-resort",
+        "title": "তারল্য সংকট ও Lender of the last resort"
+      },
+      {
+        "id": "apr-nishiddho-desh-tibbot",
+        "title": "নিষিদ্ধ দেশ তিব্বত"
+      },
+      {
+        "id": "apr-nodibihin-modhyoprachyo",
+        "title": "নদীবিহীন দেশ ও মধ্যপ্রাচ্য"
+      },
+      {
+        "id": "apr-yuri-gagarin",
+        "title": "প্রথম মহাকাশ সফর"
       }
     ]
   },
   {
     "id": "current",
-    "name": "সাম্প্রতিক (অক্টোবর–ডিসেম্বর ২০২৬)",
+    "name": "সাম্প্রতিক (সেপ্টেম্বর–ডিসেম্বর ২০২৬)",
     "description": "ঘটনাপঞ্জি, পুরস্কার, দিবস ও বিশেষ ফিচার।",
     "lessons": [
       {
@@ -224,6 +396,14 @@
       {
         "id": "division-stats",
         "title": "বিভাগভিত্তিক সর্বাধিক ও সর্বনিম্ন প্রশাসনিক একক"
+      },
+      {
+        "id": "sep-world-news-aug",
+        "title": "আন্তর্জাতিক ঘটনা: আগস্ট ২০২৬"
+      },
+      {
+        "id": "sep-bichitra-bishwa",
+        "title": "বিচিত্র বিশ্ব: নানা বিশ্বরেকর্ড"
       }
     ]
   },
@@ -295,6 +475,74 @@
       {
         "id": "oct-virtual-reality",
         "title": "ভার্চুয়াল রিয়েলিটি (Virtual Reality)"
+      },
+      {
+        "id": "sep-maglev-underwater",
+        "title": "ম্যাগলেভ ট্রেন ও সমুদ্রতলের বসতি"
+      },
+      {
+        "id": "sep-space",
+        "title": "মহাকাশ: সূর্যগ্রহণ, চন্দ্রাভিযান ও এক্সোমুন"
+      },
+      {
+        "id": "sep-dengue",
+        "title": "ডেঙ্গু: মশাবাহিত সংক্রামক রোগ"
+      },
+      {
+        "id": "sep-garlic-mosquito",
+        "title": "মশার বিরুদ্ধে রসুন"
+      },
+      {
+        "id": "sep-surgical-humanoid-robot",
+        "title": "সার্জিক্যাল রোবট ও হিউম্যানয়েড রোবট"
+      },
+      {
+        "id": "june-doorway-effect",
+        "title": "ডোরওয়ে ইফেক্ট"
+      },
+      {
+        "id": "june-doomscrolling",
+        "title": "Doomscrolling"
+      },
+      {
+        "id": "june-sunflower",
+        "title": "সূর্যমুখী কেন সূর্যের দিকে ফেরে"
+      },
+      {
+        "id": "june-sajna-lajna",
+        "title": "সজনে ও লাজনার পার্থক্য"
+      },
+      {
+        "id": "p12-computer-facts",
+        "title": "কম্পিউটার: একনজরে গুরুত্বপূর্ণ তথ্য"
+      },
+      {
+        "id": "may-captcha",
+        "title": "ক্যাপচা (CAPTCHA) কী"
+      },
+      {
+        "id": "apr-blockchain",
+        "title": "ব্লকচেইন (Blockchain)"
+      },
+      {
+        "id": "apr-city-gold",
+        "title": "সিটি গোল্ড"
+      },
+      {
+        "id": "apr-golgi-body",
+        "title": "Golgi Body (গলগি বডি)"
+      },
+      {
+        "id": "apr-grafting",
+        "title": "এক গাছেই ৪০ ধরনের ফল"
+      },
+      {
+        "id": "apr-hemophilia",
+        "title": "হিমোফিলিয়া: রক্ত জমাট না বাঁধার রোগ"
+      },
+      {
+        "id": "apr-jahaj",
+        "title": "জাহাজ: জলপথের আবিষ্কার"
       }
     ]
   },
@@ -330,6 +578,38 @@
       {
         "id": "p8-series-patterns",
         "title": "ধারা: গুণোত্তর ধারা, ঘনের সমষ্টি ও প্যাটার্ন"
+      },
+      {
+        "id": "p12-sudkosha",
+        "title": "সুদকষা: সূত্রাবলি"
+      },
+      {
+        "id": "p12-series-sum-formulas",
+        "title": "ধারার সমষ্টির সূত্র"
+      },
+      {
+        "id": "p12-inequality-rules",
+        "title": "অসমতার নিয়ম ও ব্যবধি"
+      },
+      {
+        "id": "p12-logarithm",
+        "title": "লগারিদম: ধারণা ও সূত্র"
+      },
+      {
+        "id": "p12-exponent",
+        "title": "সূচকের সূত্রাবলি"
+      },
+      {
+        "id": "p12-set",
+        "title": "সেট: ধারণা, প্রক্রিয়া ও সূত্র"
+      },
+      {
+        "id": "p12-permutation-combination",
+        "title": "বিন্যাস ও সমাবেশ"
+      },
+      {
+        "id": "p12-algebraic-lcm-hcf",
+        "title": "বীজগণিতীয় ভগ্নাংশ, লসাগু ও গসাগু"
       }
     ]
   },
@@ -353,6 +633,18 @@
       {
         "id": "cadet-syllabus",
         "title": "ক্যাডেট কলেজ ভর্তি পরীক্ষা ২০২৭: নতুন মানবণ্টন"
+      },
+      {
+        "id": "sep-bhorti-math-gk",
+        "title": "ভর্তি প্রস্তুতি: গণিত ও সাধারণ জ্ঞান"
+      },
+      {
+        "id": "june-viva-12-reasons",
+        "title": "ভালো ভাইভার পরেও চাকরি না পাওয়ার ১২ কারণ"
+      },
+      {
+        "id": "apr-viva-5-mistakes",
+        "title": "ভাইভায় বসার আগে এড়িয়ে চলুন ৫টি ভুল"
       }
     ]
   }

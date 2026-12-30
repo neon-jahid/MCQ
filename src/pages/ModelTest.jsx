@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Options, QuestionText } from '../components/Question.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
 import SetPicker from '../components/SetPicker.jsx'
+import { record } from '../tracker.js'
 import { L, baseKey, keyOf, questionsOfSet, read, savedTest, sectionOf, setNumbers, write } from '../lib.js'
 
 const fresh = () => ({ ans: {}, start: 0, done: false, used: 0 })
@@ -21,6 +22,7 @@ export default function ModelTest({ cat }) {
   const resultRef = useRef(null)
 
   const Q = questionsOfSet(cat, set)
+  const submitted = useRef(false) // set on submit, so reopening an old result is not counted again
   const { minutes, negative, note } = cat.test
   const total = minutes * 60
 
@@ -30,7 +32,14 @@ export default function ModelTest({ cat }) {
     ? Math.max(0, total - st.used)
     : st.start ? Math.max(0, total - Math.floor((now - st.start) / 1000)) : total
 
+  useEffect(() => {
+    if (!st.done || !submitted.current) return
+    submitted.current = false
+    Q.forEach((q, i) => { if (st.ans[i] !== undefined) record(q, st.ans[i] === q.answer) })
+  }, [st.done])
+
   const finish = () => {
+    submitted.current = true
     setSt((cur) => {
       if (cur.done) return cur
       const used = cur.start ? Math.min(total, Math.floor((Date.now() - cur.start) / 1000)) : 0

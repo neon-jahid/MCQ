@@ -1,13 +1,26 @@
 import { useState } from 'react'
 import { L, url } from '../lib.js'
+import { questionKey, saved, toggleSaved } from '../tracker.js'
 
 export function QuestionText({ item, number }) {
   return (
     <>
-      {item.topic && <p className="tp">{item.topic}</p>}
+      <div className="qhead">
+        <p className="tp">{item.topic}</p>
+        <SaveButton item={item} />
+      </div>
       <p className="qt"><span className="qn">{number}.</span><span>{item.q}</span></p>
       {item.image && <img className="qimg" src={url(`${item.category}/images/${item.image}`)} alt={`Figure for question ${number}`} />}
     </>
+  )
+}
+
+function SaveButton({ item }) {
+  const [on, setOn] = useState(() => saved().includes(questionKey(item)))
+  return (
+    <button type="button" className={'save' + (on ? ' on' : '')} aria-pressed={on} onClick={() => setOn(toggleSaved(item))}>
+      {on ? '★ Saved' : '☆ Save'}
+    </button>
   )
 }
 

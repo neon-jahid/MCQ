@@ -9,14 +9,16 @@ const DAYS = 'mcq-days'
 const parse = (key, empty) => {
   try { return JSON.parse(read(userKey(key))) || empty } catch { return empty }
 }
+// keys saved earlier began with the category id
+const plain = (key) => key.replace(/^(bank-it|bcs|primary|others)\|/, '')
 const save = (key, value) => write(userKey(key), JSON.stringify(value))
 
 // a question is recognised by its text, so it survives new questions being added
-export const questionKey = (q) => [q.category, q.q, ...q.options].join('|')
+export const questionKey = (q) => [q.q, ...(q.options || [q.answerText])].join('|')
 
 export const dayOf = (date) => date.toLocaleDateString('en-CA') // yyyy-mm-dd, local time
 
-export const tried = () => parse(TRIED, {}) // { key: { ok, n } }
+export const tried = () => Object.fromEntries(Object.entries(parse(TRIED, {})).map(([k, v]) => [plain(k), v])) // { key: { ok, n } }
 export function record(question, ok) {
   const all = tried()
   const key = questionKey(question)
@@ -26,6 +28,16 @@ export function record(question, ok) {
   const today = dayOf(new Date())
   d[today] = (d[today] || 0) + 1
   save(DAYS, d)
+}
+
+const SAVED = 'mcq-saved'
+export const saved = () => [...new Set(parse(SAVED, []).map(plain))] // question keys, newest first
+export function toggleSaved(question) {
+  const key = questionKey(question)
+  const list = saved()
+  const on = !list.includes(key)
+  save(SAVED, on ? [key, ...list] : list.filter((k) => k !== key))
+  return on
 }
 
 export const days = () => parse(DAYS, {}) // { day: answers given }

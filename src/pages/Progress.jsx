@@ -1,19 +1,10 @@
 import { useEffect, useState } from 'react'
-import { Options, QuestionText } from '../components/Question.jsx'
+import Quiz from '../components/Quiz.jsx'
 import UserName from '../components/UserName.jsx'
-import { L, allQuestions, questionsOfSet, savedTest, setNumbers } from '../lib.js'
-import { clearRecord, days, lastDays, questionKey, record, saveTest, streak, summary, tests, tried } from '../tracker.js'
+import { allQuestions, questionsOfSet, savedTest, setNumbers, shuffle } from '../lib.js'
+import { clearRecord, days, lastDays, questionKey, streak, summary, tests, tried } from '../tracker.js'
 import { currentUser } from '../users.js'
 import './Progress.css'
-
-const shuffle = (list) => {
-  const a = [...list]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
 
 // submitted model tests, read from the saved answers of each set
 function modelResults(bank) {
@@ -63,7 +54,7 @@ export default function Progress({ bank, onUser }) {
       <main className="wrap">
         <header className="top"><h1>Warm-up test</h1></header>
         <p className="back"><button className="btn ghost" type="button" onClick={() => setTest(null)}>Back to my progress</button></p>
-        <Test items={test} onSubmitted={refresh} onAgain={() => setTest(null)} />
+        <Quiz items={test} onSubmitted={refresh} onAgain={() => setTest(null)} />
       </main>
     )
   }
@@ -107,7 +98,7 @@ export default function Progress({ bank, onUser }) {
       ) : (
         <>
           <section className="panel">
-            <h2>Take a test on your warm-up questions</h2>
+            <h2>Take a test on questions you tried</h2>
             <div className="pick">
               <label htmlFor="testSize">Questions in the test</label>
               <select id="testSize" value={size} onChange={(e) => setSize(+e.target.value)}>
@@ -154,7 +145,7 @@ export default function Progress({ bank, onUser }) {
 
       {history.length > 0 && (
         <section className="panel">
-          <h2>Warm-up test scores</h2>
+          <h2>Quiz scores</h2>
           <div className="tablebox">
             <table className="brk">
               <thead><tr><th>Taken on</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Score</th></tr></thead>
@@ -187,59 +178,10 @@ export default function Progress({ bank, onUser }) {
       {(total > 0 || history.length > 0) && (
         <p>
           <button className={'btn ' + (armed ? 'danger' : 'ghost')} type="button" onClick={() => { if (!armed) return setArmed(true); clearRecord(); setArmed(false); refresh() }}>
-            {armed ? 'Confirm: delete my warm-up record' : 'Clear my warm-up record'}
+            {armed ? 'Confirm: delete my practice record' : 'Clear my practice record'}
           </button>
         </p>
       )}
     </main>
-  )
-}
-
-function Test({ items, onSubmitted, onAgain }) {
-  const [ans, setAns] = useState({})
-  const [done, setDone] = useState(false)
-  const answered = Object.keys(ans).length
-  const right = items.filter((q, i) => ans[i] === q.answer).length
-
-  const submit = () => {
-    items.forEach((q, i) => { if (ans[i] !== undefined) record(q, ans[i] === q.answer) })
-    saveTest({ at: Date.now(), total: items.length, right, wrong: answered - right, blank: items.length - answered })
-    setDone(true)
-    onSubmitted()
-    window.scrollTo(0, 0)
-  }
-
-  return (
-    <>
-      {done ? (
-        <section id="result" aria-live="polite">
-          <h2>Your result</h2>
-          <p className="score">{right} <small>out of {items.length}</small></p>
-          <p className="sub">{right} correct, {answered - right} wrong, {items.length - answered} blank. No negative marking.</p>
-          <button className="btn" type="button" onClick={onAgain}>Take another test</button>
-        </section>
-      ) : (
-        <div className="bar">
-          <span className="count">{answered} of {items.length} answered</span>
-          <span className="spacer" />
-          <button className="btn" type="button" onClick={submit}>Submit test</button>
-        </div>
-      )}
-      {items.map((item, i) => {
-        const a = ans[i]
-        const k = done ? (a === undefined ? 'skip' : a === item.answer ? 'ok' : 'no') : ''
-        return (
-          <div key={i} className={'q' + (k ? ' done ' + k : '')} data-subject={item.subject}>
-            <QuestionText item={item} number={i + 1} />
-            <Options item={item} name={`w${i}`} number={i + 1} picked={a} reveal={done} onPick={(j) => { if (!done) setAns({ ...ans, [i]: j }) }} />
-            {done && (
-              <p className="verdict">
-                <b className={k}>{k === 'ok' ? 'Correct.' : k === 'no' ? 'Wrong.' : 'Not answered.'}</b> Answer: {L[item.answer]}. {item.explanation}{item.unverified && ' (উত্তরটি যাচাই করা যায়নি)'}
-              </p>
-            )}
-          </div>
-        )
-      })}
-    </>
   )
 }
